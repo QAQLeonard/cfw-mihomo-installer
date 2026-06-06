@@ -1,0 +1,9 @@
+*.bak
+*.bak-*
+*.log
+*.tmp
+*.zip
+*.exe
+.DS_Store
+Thumbs.db
+
